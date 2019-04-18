@@ -10,4 +10,4 @@
   Learn about Vise's utility classes.
 
 5. [Grid:](https://github.com/Appforge-lab/CSS-Vise/wiki/Grid)
-  Learn about **row**, **col**, **box**, **void**
+  Learn about Vise's flexbox based grid system
