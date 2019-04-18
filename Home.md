@@ -1,3 +1,5 @@
+Welcome to Vise's wiki. Here we document everything there is to know for you to get started with Vise
+
 # Table of Contents
 
 1. [Vise:](https://github.com/Appforge-lab/CSS-Vise/wiki/Vise)
