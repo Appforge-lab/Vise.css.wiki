@@ -18,7 +18,7 @@ Vise is not the usual framework, it is not based only on making CSS styling a fa
 
 - **Minimalism**
 
-  Vise is meant to be minimal while offering the basic features to build a consistent user experience. With around 30kb of size, Vise is one of the most lightweight frameworks. Based on a simple naming convention and a powerful grid system, it forms a reliable starting point for your project.
+  Vise is meant to be minimal while offering the basic features to build a consistent user experience. Based on a simple naming convention and a powerful grid system, it forms a reliable starting point for your project.
 
 # Vise with Bootstrap
 
