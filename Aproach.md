@@ -1,5 +1,3 @@
-## Approach
-
 Vise is not the usual framework, it's not based only on making CSS styling a faster process but also forged with some notions in mind:
 
 - **Encapsulation**
