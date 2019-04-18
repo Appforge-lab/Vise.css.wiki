@@ -1,13 +1,13 @@
 # Table of Contents
 
-1. [Vise:](https://github.com/Appforge-lab/css-vise/blob/master/docs/vise.md)
-  A simple use of Vise with Bootstrap and an introduction to Vise's class assignement convention.
+1. [Vise:](https://github.com/Appforge-lab/CSS-Vise/wiki/Vise)
+  A basic introduction to vise
   
-3. [Elements:](https://github.com/Appforge-lab/css-vise/blob/master/docs/elements.md)
+3. [Elements:](https://github.com/Appforge-lab/CSS-Vise/wiki/Elements)
   Typography, inputs, table, lists, buttons, etc.
 
-4. [General classes:](https://github.com/Appforge-lab/css-vise/blob/master/docs/general_classes.md)
+4. [General classes:](https://github.com/Appforge-lab/CSS-Vise/wiki/General-Purpose-Classes)
   Learn about **fill**, **color**, **style**, **opacity**, **padding**, **width**/**height**, **align**, **adapt**, **reset**, etc.
 
-5. [Grid:](https://github.com/Appforge-lab/css-vise/blob/master/docs/grid.md)
+5. [Grid:](https://github.com/Appforge-lab/CSS-Vise/wiki/Grid)
   Learn about **row**, **col**, **box**, **void**
