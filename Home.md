@@ -1,4 +1,4 @@
-Welcome, here we document everything there is to know for you to get started with Vise
+Welcome, here we document everything there is to know for you to get started with Vise.
 
 # Table of Contents
 
