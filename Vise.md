@@ -1,3 +1,5 @@
+Vise is a minimal vanilla CSS framework that is capable of building consistent and reliable user experiences. With around 30kb of size, Vise is a median between light as a feather and heavy as a rock frameworks. It is mainly based on encapsulation, self-reliance and minimalism notions.
+
 # Approach
 
 Vise is not the usual framework, it's not based only on making CSS styling a faster process but also forged with some notions in mind:
