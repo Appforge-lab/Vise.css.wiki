@@ -2,7 +2,7 @@ Vise is a minimal vanilla CSS framework that is capable of building consistent a
 
 # Approach
 
-Vise is not the usual framework, it's not based only on making CSS styling a faster process but also forged with some notions in mind:
+Vise is not the usual framework, it is not based only on making CSS styling a faster process but also forged with some notions in mind:
 
 - **Encapsulation**
 
